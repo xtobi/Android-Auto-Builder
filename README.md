@@ -1,3 +1,4 @@
+<img width="3120" height="4160" alt="IMG_20261223_171433463" src="https://github.com/user-attachments/assets/72fd9af9-1172-46e8-b564-02cac9099645" />
 # Android Auto Builder
 
 A GitHub-hosted Android APK builder. Upload a complete Android Studio project ZIP under `input/`; GitHub Actions builds a debug APK in the cloud and publishes it as an Actions artifact.
